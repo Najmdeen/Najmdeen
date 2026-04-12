@@ -1,4 +1,4 @@
-# Hi there, I'm Najmdeen 👋
+# Hi there, I'm Najeemdeen 👋
 ### 🚀 Data Engineer | Cloud Infrastructure | ETL Orchestration
 I am a Data Engineer passionate about building scalable, automated, and reliable data pipelines. With a strong foundation in Data Science and Machine Learning, I specialize in engineering the backend infrastructure and clean data models that downstream analytics and AI applications rely on.
 *   ☁️ **Cloud & Infrastructure:** AWS (S3, EC2, RDS), Docker, Linux
