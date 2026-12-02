@@ -15,7 +15,7 @@ I'm a Data Engineer focused on building scalable, automated, and reliable data p
 
 ## Featured Data Engineering Projects
 
-### [Olist E-Commerce Databricks Medallion Lakehouse](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FNajmdeen%2Folist-databricks-medallion-lakehouse)
+### [Olist E-Commerce Databricks Medallion Lakehouse](https://github.com/Najmdeen/olist-databricks-medallion-lakehouse)
 End-to-end **Databricks Unity Catalog** lakehouse transforming 9 raw Brazilian e-commerce datasets (1.55M+ rows) through Bronze, Silver, and Gold layers with automated Data Quality gates and an executive AI/BI Dashboard.
 * **Tech Stack:** Databricks Serverless SQL, Delta Lake, Unity Catalog, Liquid Clustering, Databricks Workflows, AI/BI Dashboards
 * **Engineering Impact:** Modeled a zero-fan-out **Kimball Star Schema** (5 conformed dimensions, 3 fact tables) with **SCD Type 2** customer address history (`LAG`/`LEAD` backfill + incremental Delta `MERGE INTO` upserts) and 3 fail-loud `ASSERT_TRUE` quality checks confirming `0` duplicate keys, `0` orphan foreign keys, and `0.00` Bronze-to-Gold revenue variance across **R$13.22M** in delivered GMV.
