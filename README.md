@@ -33,13 +33,13 @@ End-to-end, automated Medallion Architecture data pipeline deployed on AWS cloud
 ### [Production Airflow Orchestration \& Data Quality](https://github.com/Najmdeen/advanced-airflow-pipeline)
 Modular orchestration and validation repositories demonstrating production pipeline reliability and testing.
 * **Tech Stack:** Apache Airflow, Great Expectations, Python, SQL
-* **Engineering Impact:** Implemented automated task dependencies, retry logic, and schema/data quality validation gates across [advanced-airflow-pipeline](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FNajmdeen%2Fadvanced-airflow-pipeline) and [great-expectations-data-quality](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FNajmdeen%2Fgreat-expectations-data-quality).
-
+* **Engineering Impact:** Implemented automated task dependencies, retry logic, and schema/data quality validation gates across [advanced-airflow-pipeline](https://github.com/Najmdeen/advanced-airflow-pipeline) and [great-expectations-data-quality](https://github.com/Najmdeen/great-expectations-data-quality).
+  
 ### [AWS Data Infrastructure as Code (Terraform)](https://github.com/Najmdeen/terraform-aws-infrastructure)
 Reproducible cloud provisioning and monitoring for data engineering workloads.
 * **Tech Stack:** Terraform (HCL), AWS, CloudWatch
-* **Engineering Impact:** Codified AWS infrastructure provisioning and automated observability across [terraform-aws-infrastructure](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FNajmdeen%2Fterraform-aws-infrastructure) and [aws-cloudwatch-monitoring-terraform](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FNajmdeen%2Faws-cloudwatch-monitoring-terraform).
-
+* **Engineering Impact:** Codified AWS infrastructure provisioning and automated observability across [terraform-aws-infrastructure](https://github.com/Najmdeen/terraform-aws-infrastructure) and [aws-cloudwatch-monitoring-terraform](https://github.com/Najmdeen/aws-cloudwatch-monitoring-terraform).
+  
 ## Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/najeemdeenlamidi/) · [adnaj4real@gmail.com](mailto:adnaj4real@gmail.com)
